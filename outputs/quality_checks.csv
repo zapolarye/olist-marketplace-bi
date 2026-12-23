@@ -1,0 +1,8 @@
+check_name,failures
+order_fact_duplicate_ids,0
+order_fact_row_difference,0
+item_fact_row_difference,0
+item_gmv_reconciliation_cents,0
+missing_order_customer,0
+orphan_item_order,0
+invalid_price_or_freight,0
