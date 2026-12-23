@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-label="Olist sales and delivery analytics, static preview of SQL aggregates"><title>Olist Marketplace Performance — SQL overview</title><g font-family="Arial,DejaVu Sans,sans-serif">
+<rect x="0" y="0" width="1200" height="850" fill="#FCEEF4" rx="24"/>
+<text x="36" y="47" font-size="27" font-weight="700" fill="#302632" text-anchor="start">OLIST / MARKETPLACE PERFORMANCE</text>
+<text x="36" y="76" font-size="17" font-weight="400" fill="#775567" text-anchor="start">Brazilian e-commerce  •  Jan 2017 — Aug 2018  •  Static SQL preview</text>
+<rect x="36" y="99" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="53" y="128" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Delivered GMV</text>
+<text x="53" y="166" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">R$ 13.18M</text>
+<rect x="416" y="99" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="433" y="128" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Orders</text>
+<text x="433" y="166" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">99,092</text>
+<rect x="796" y="99" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="813" y="128" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Delivered</text>
+<text x="813" y="166" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">96,211</text>
+<rect x="36" y="203" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="53" y="232" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Average order value</text>
+<text x="53" y="270" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">R$ 137.00</text>
+<rect x="416" y="203" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="433" y="232" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Late deliveries</text>
+<text x="433" y="270" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">6.79%</text>
+<rect x="796" y="203" width="368" height="92" fill="#ffffff" rx="14"/>
+<text x="813" y="232" font-size="15" font-weight="600" fill="#775567" text-anchor="start">Average review</text>
+<text x="813" y="270" font-size="31" font-weight="700" fill="#BD3473" text-anchor="start">4.09 / 5</text>
+<rect x="36" y="310" width="744" height="233" fill="#ffffff" rx="14"/>
+<text x="54" y="340" font-size="19" font-weight="700" fill="#302632" text-anchor="start">Monthly delivered GMV (BRL)</text>
+<path d="M96 507.0 L755 507.0" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="89" y="512.0" font-size="12" font-weight="400" fill="#775567" text-anchor="end">0k</text>
+<path d="M96 470.75 L755 470.75" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="89" y="475.75" font-size="12" font-weight="400" fill="#775567" text-anchor="end">250k</text>
+<path d="M96 434.5 L755 434.5" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="89" y="439.5" font-size="12" font-weight="400" fill="#775567" text-anchor="end">500k</text>
+<path d="M96 398.25 L755 398.25" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="89" y="403.25" font-size="12" font-weight="400" fill="#775567" text-anchor="end">750k</text>
+<path d="M96 362.0 L755 362.0" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="89" y="367.0" font-size="12" font-weight="400" fill="#775567" text-anchor="end">1000k</text>
+<text x="96.0" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-01</text>
+<text x="234.73684210526315" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-05</text>
+<text x="373.4736842105263" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-09</text>
+<text x="512.2105263157895" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-01</text>
+<text x="650.9473684210526" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-05</text>
+<text x="755.0" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-08</text>
+<polyline points="96.0,490.8 130.7,473.0 165.4,454.9 200.1,457.6 234.7,436.0 269.4,445.8 304.1,437.2 338.8,426.6 373.5,418.9 408.2,413.0 442.8,363.8 477.5,401.7 512.2,372.9 546.9,387.2 581.6,368.8 616.3,365.8 650.9,365.3 685.6,382.9 720.3,381.1 755.0,385.4" stroke="#D54D8C" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<rect x="792" y="310" width="372" height="233" fill="#ffffff" rx="14"/>
+<text x="810" y="340" font-size="19" font-weight="700" fill="#302632" text-anchor="start">Late delivery rate</text>
+<path d="M852 507.0 L1139 507.0" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="845" y="512.0" font-size="12" font-weight="400" fill="#775567" text-anchor="end">0%</text>
+<path d="M852 470.75 L1139 470.75" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="845" y="475.75" font-size="12" font-weight="400" fill="#775567" text-anchor="end">5%</text>
+<path d="M852 434.5 L1139 434.5" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="845" y="439.5" font-size="12" font-weight="400" fill="#775567" text-anchor="end">10%</text>
+<path d="M852 398.25 L1139 398.25" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="845" y="403.25" font-size="12" font-weight="400" fill="#775567" text-anchor="end">15%</text>
+<path d="M852 362.0 L1139 362.0" stroke="#F0DCE5" stroke-width="1" fill="none"/>
+<text x="845" y="367.0" font-size="12" font-weight="400" fill="#775567" text-anchor="end">20%</text>
+<text x="852.0" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-01</text>
+<text x="912.421052631579" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-05</text>
+<text x="972.8421052631579" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2017-09</text>
+<text x="1033.2631578947369" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-01</text>
+<text x="1093.6842105263158" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-05</text>
+<text x="1139.0" y="526" font-size="12" font-weight="400" fill="#775567" text-anchor="middle">2018-08</text>
+<polyline points="852.0,485.8 867.1,485.5 882.2,473.9 897.3,459.4 912.4,485.3 927.5,485.0 942.6,486.8 957.7,485.9 972.8,475.2 987.9,476.7 1003.1,417.1 1018.2,452.9 1033.3,465.7 1048.4,404.6 1063.5,369.5 1078.6,474.4 1093.7,459.4 1108.8,498.6 1123.9,482.5 1139.0,462.1" stroke="#D54D8C" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<rect x="36" y="555" width="1128" height="245" fill="#ffffff" rx="14"/>
+<text x="54" y="585" font-size="19" font-weight="700" fill="#302632" text-anchor="start">GMV by leading categories (full historical period)</text>
+<text x="54" y="618" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">health beauty</text>
+<rect x="240" y="605" width="785.0" height="14" fill="#D54D8C" rx="4"/>
+<text x="1035.0" y="618" font-size="13" font-weight="400" fill="#775567" text-anchor="start">1,230k</text>
+<text x="54" y="640" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">watches gifts</text>
+<rect x="240" y="627" width="742.8044148809632" height="14" fill="#D54D8C" rx="4"/>
+<text x="992.8044148809632" y="640" font-size="13" font-weight="400" fill="#775567" text-anchor="start">1,163k</text>
+<text x="54" y="662" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">bed bath table</text>
+<rect x="240" y="649" width="653.096971430779" height="14" fill="#D54D8C" rx="4"/>
+<text x="903.096971430779" y="662" font-size="13" font-weight="400" fill="#775567" text-anchor="start">1,023k</text>
+<text x="54" y="684" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">sports leisure</text>
+<rect x="240" y="671" width="608.3324399224924" height="14" fill="#D54D8C" rx="4"/>
+<text x="858.3324399224924" y="684" font-size="13" font-weight="400" fill="#775567" text-anchor="start">953k</text>
+<text x="54" y="706" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">computers accessories</text>
+<rect x="240" y="693" width="566.9711568186116" height="14" fill="#D54D8C" rx="4"/>
+<text x="816.9711568186116" y="706" font-size="13" font-weight="400" fill="#775567" text-anchor="start">888k</text>
+<text x="54" y="728" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">furniture decor</text>
+<rect x="240" y="715" width="450.89081108447556" height="14" fill="#D54D8C" rx="4"/>
+<text x="700.8908110844756" y="728" font-size="13" font-weight="400" fill="#775567" text-anchor="start">706k</text>
+<text x="54" y="750" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">housewares</text>
+<rect x="240" y="737" width="392.22091825717786" height="14" fill="#D54D8C" rx="4"/>
+<text x="642.2209182571778" y="750" font-size="13" font-weight="400" fill="#775567" text-anchor="start">614k</text>
+<text x="54" y="772" font-size="13" font-weight="400" fill="#51414c" text-anchor="start">cool stuff</text>
+<rect x="240" y="759" width="388.9114823828898" height="14" fill="#D54D8C" rx="4"/>
+<text x="638.9114823828897" y="772" font-size="13" font-weight="400" fill="#775567" text-anchor="start">609k</text>
+<text x="36" y="827" font-size="14" font-weight="400" fill="#775567" text-anchor="start">SOURCE: Olist open dataset  •  SQL validated  •  DataLens implementation linked in README</text>
+</g></svg>
