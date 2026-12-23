@@ -2,9 +2,11 @@
 
 **End-to-end BI case study · E-commerce · SQL · Python · Yandex DataLens**
 
-[Интерактивный дашборд в DataLens](https://datalens.ru/ra8voay3te5u9) · [Метрики и настройки](docs/datalens.md) · [SQL-витрины](sql/03_marts.sql) · [Проверки качества](outputs/quality_checks.csv)
+[Дашборд DataLens (может требовать доступ)](https://datalens.ru/ra8voay3te5u9) · [Метрики и настройки](docs/datalens.md) · [SQL-витрины](sql/03_marts.sql) · [Проверки качества](outputs/quality_checks.csv)
 
 > Самостоятельный кейс портфолио на публичном датасете Olist; не коммерческий проект и не опыт работы в Olist.
+
+**Ключевой результат:** 13,18 млн BRL оборота доставленных товаров, 99 092 заказа; 6,79% доставок опоздали. Дашборд помогает локализовать проблемы по категориям и времени. 7/7 SQL-проверок прошли.
 
 ![Статическое превью аналитики, построенное из SQL-выгрузок](assets/overview.svg)
 
